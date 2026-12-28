@@ -718,3 +718,12 @@ figcaption{margin-top:12px;font-size:var(--fs-small);color:var(--ink-3)}
 .v4__band--duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(6px,.8vw,10px)}
 .v4__band--duo img{object-position:50% 50%}
 @media(max-width:900px){.v4__band--duo img{height:auto;aspect-ratio:3/4}}
+
+/* language switch: the current language is text, the other one is a link */
+.langswitch a,.langswitch span{
+  font:inherit;background:none;border:0;padding:6px 8px;color:var(--ink-3);
+  border-radius:2px;text-decoration:none;display:inline-block;
+}
+.langswitch a:hover{color:var(--ink)}
+.langswitch [aria-current="true"]{color:var(--ink);font-weight:500}
+.langswitch a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}

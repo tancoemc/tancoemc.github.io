@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tancoemc.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/about.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/ar/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/about.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/services.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/ar/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/services.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/projects.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tancoemc.com/ar/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancoemc.com/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tancoemc.com/ar/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancoemc.com/projects.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>
