@@ -404,3 +404,17 @@ figcaption{margin-top:12px;font-size:var(--fs-small);color:var(--ink-3)}
 }
 .site[lang="ar"] .team-line{line-height:1.7}
 @media (max-width:640px){.team-line{font-size:1.1875rem}}
+
+/* sector galleries */
+.gal{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(14px,2vw,24px);margin-top:clamp(24px,3vw,34px);max-width:820px;
+}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.gal--wide img{aspect-ratio:16/10}
+.gal figcaption{margin-top:10px}
+@media (max-width:620px){
+  .gal{grid-template-columns:1fr}
+  .gal img{aspect-ratio:3/2}
+}
